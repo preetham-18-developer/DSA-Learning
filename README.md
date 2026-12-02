@@ -15,6 +15,7 @@
 | [0053-maximum-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0055-jump-game/) | Medium |
 | [0057-insert-interval](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0057-insert-interval/) | Medium |
+| [0063-unique-paths-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0064-minimum-path-sum/) | Medium |
 | [0078-subsets](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0079-word-search/) | Medium |
@@ -102,6 +103,7 @@
 | [0053-maximum-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0062-unique-paths/) | Medium |
+| [0063-unique-paths-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0072-edit-distance/) | Medium |
@@ -398,6 +400,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0036-valid-sudoku/) | Medium |
+| [0063-unique-paths-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0064-minimum-path-sum/) | Medium |
 | [0079-word-search](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0079-word-search/) | Medium |
 | [0085-maximal-rectangle](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0085-maximal-rectangle/) | Hard |
