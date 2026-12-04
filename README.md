@@ -11,6 +11,7 @@
 | [0041-first-missing-positive](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0045-jump-game-ii/) | Medium |
+| [0046-permutations](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0055-jump-game/) | Medium |
@@ -474,6 +475,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0022-generate-parentheses/) | Medium |
 | [0040-combination-sum-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0079-word-search/) | Medium |
