@@ -122,6 +122,7 @@
 | [0907-sum-of-subarray-minimums](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -379,6 +380,7 @@
 | [1544-make-the-string-great](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1544-make-the-string-great/) | Easy |
 | [1598-crawler-log-folder](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1598-crawler-log-folder/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -396,6 +398,7 @@
 | [0680-valid-palindrome-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
