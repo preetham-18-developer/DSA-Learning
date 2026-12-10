@@ -70,6 +70,7 @@
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -284,6 +285,7 @@
 | [0575-distribute-candies](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0575-distribute-candies/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -383,6 +385,7 @@
 | [1598-crawler-log-folder](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1598-crawler-log-folder/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -552,6 +555,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
