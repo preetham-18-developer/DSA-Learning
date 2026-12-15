@@ -23,6 +23,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0085-maximal-rectangle/) | Hard |
 | [0090-subsets-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0090-subsets-ii/) | Medium |
+| [0119-pascals-triangle-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0135-candy](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0135-candy/) | Hard |
 | [0137-single-number-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0137-single-number-ii/) | Medium |
@@ -115,6 +116,7 @@
 | [0072-edit-distance](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0072-edit-distance/) | Medium |
 | [0085-maximal-rectangle](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0085-maximal-rectangle/) | Hard |
 | [0091-decode-ways](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0091-decode-ways/) | Medium |
+| [0119-pascals-triangle-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0198-house-robber/) | Medium |
