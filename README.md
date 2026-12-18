@@ -73,6 +73,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Two Pointers
@@ -131,6 +132,7 @@
 | [0918-maximum-sum-circular-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -233,6 +235,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1314-matrix-block-sum](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1314-matrix-block-sum/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -628,4 +631,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
