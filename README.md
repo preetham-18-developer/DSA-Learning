@@ -297,6 +297,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -398,6 +399,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -416,6 +418,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -423,6 +426,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -552,6 +556,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0274-h-index](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0274-h-index/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
