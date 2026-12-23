@@ -132,6 +132,7 @@
 | [0918-maximum-sum-circular-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Stack
@@ -295,6 +296,7 @@
 | [0575-distribute-candies](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0575-distribute-candies/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -397,6 +399,7 @@
 | [1598-crawler-log-folder](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1598-crawler-log-folder/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
