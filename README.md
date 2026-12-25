@@ -327,6 +327,7 @@
 | [0486-predict-the-winner](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0509-fibonacci-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1006-clumsy-factorial](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1006-clumsy-factorial/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
@@ -532,6 +533,7 @@
 | [0260-single-number-iii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0260-single-number-iii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0342-power-of-four](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0342-power-of-four/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -539,6 +541,7 @@
 | [0079-word-search](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
@@ -643,4 +646,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
