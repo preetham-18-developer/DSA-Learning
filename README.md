@@ -75,6 +75,7 @@
 | [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -300,6 +301,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -431,6 +433,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/preetham-18-developer/DSA-Learning/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -467,6 +470,7 @@
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
