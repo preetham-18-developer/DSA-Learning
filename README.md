@@ -338,6 +338,7 @@
 | [1071-greatest-common-divisor-of-strings](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/preetham-18-developer/DSA-Learning/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
+| [3360-stone-removal-game](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3360-stone-removal-game/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -473,6 +474,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/preetham-18-developer/DSA-Learning/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
+| [3360-stone-removal-game](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/preetham-18-developer/DSA-Learning/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Recursion
